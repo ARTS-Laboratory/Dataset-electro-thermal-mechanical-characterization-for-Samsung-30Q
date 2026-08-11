@@ -1,20 +1,27 @@
-## Cell 1 Graphs:
+# Potentiostatic EIS Plots
+## Cells Tested: 
+	 - 30Q_4
+	 - 30Q_5
+	 - 30Q_6
 
-<img src="./media/30Q_Cell_1_Bode.png" width="500" height="333.33" alt="Cell 1 Bode Plot">
-<img src="./media/30Q_Cell_1_Nyquist.png" width="500" height="333.33" alt="Cell 1 Nyquist Plot">
+## Cell 30Q_4 Graphs:
+<img src="media/30Q_4_Bode.png" width="500" height="333.33" alt="30Q_4 Bode Plot">
+<img src="media/30Q_4_Nyquist.png" width="500" height="333.33" alt="30Q_4 Nyquist Plot">
 
-## Cell 2 Graphs:
 
-<img src="./media/30Q_Cell_2_Bode.png" width="500" height="333.33" alt="Cell 2 Bode Plot">
-<img src="./media/30Q_Cell_2_Nyquist.png" width="500" height="333.33" alt="Cell 2 Nyquist Plot">
 
-## Cell 3 Graphs:
+## Cell 30Q_5 Graphs:
+<img src="media/30Q_5_Bode.png" width="500" height="333.33" alt="30Q_5 Bode Plot">
+<img src="media/30Q_5_Nyquist.png" width="500" height="333.33" alt="30Q_5 Nyquist Plot">
 
-<img src="./media/30Q_Cell_3_Bode.png" width="500" height="333.33" alt="Cell 3 Bode Plot">
-<img src="./media/30Q_Cell_3_Nyquist.png" width="500" height="333.33" alt="Cell 3 Nyquist Plot">
+
+
+## Cell 30Q_6 Graphs:
+<img src="media/30Q_6_Bode.png" width="500" height="333.33" alt="30Q_6 Bode Plot">
+<img src="media/30Q_6_Nyquist.png" width="500" height="333.33" alt="30Q_6 Nyquist Plot">
+
 
 ## Overlay Graphs:
-
-<img src="./media/30Q_Overlay_Bode.png" width="500" height="333.33" alt="Overlay Bode Plot">
-<img src="./media/30Q_Overlay_Nyquist.png" width="500" height="333.33" alt="Overlay Nyquist Plot">
+<img src="media/Overlay_Bode.png" width="500" height="333.33" alt="Overlay Bode Plot">
+<img src="media/Overlay_Nyquist.png" width="500" height="333.33" alt="Overlay Nyquist Plot">
 
