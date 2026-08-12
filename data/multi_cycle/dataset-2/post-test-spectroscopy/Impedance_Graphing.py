@@ -11,8 +11,6 @@ Only needed file.
 
 #%% Setup
 import os
-# import numpy as np
-# import pandas as pd
 import gamry_parser as parser
 import matplotlib.pyplot as plt
 from pathlib import Path
@@ -22,7 +20,7 @@ from pathlib import Path
 # =============================================================================
 # Paths
 DTA_FOLDER = Path("data")           # Path to where .DTA files are stored
-GRAPH_FOLDER = Path("media")      # Path to where graphs are created/stored
+GRAPH_FOLDER = Path("media")        # Path to where graphs are created/stored
 MD_PATH = Path('Display_Graphs.md') # Path to the .md file
 
 # Saving
@@ -84,7 +82,7 @@ def create_plots(
         colors: list | None = plt.rcParams['axes.prop_cycle'].by_key()['color'],
         save_type: str | None = '.png',
         save_toggle: bool | None = False,
-        save_generic_name: bool | None = False,
+        save_to_md: bool | None = False,
         show_graphs: bool | None = False,
         ylabel_mag: str | None = 'Zmod (Ω)',
         ylabel_phase: str | None = 'Zphz (°)',
@@ -101,7 +99,7 @@ def create_plots(
         colors (list, optional): list of colors plotted. Defaults to axes.prop_cycle list from matplotlib
         save_type (str, optional): str for graph saving file extension. Defaults to .png
         save_toggle (bool, optional): bool for saving graphs. Defaults to False.
-        save_generic_name (bool, optional): bool for if you want to export the files to .MD. Defaults to False.
+        save_to_md (bool, optional): bool for if you want to export the files to .MD. Defaults to False.
         show_graphs (bool, optional): bool for if you want to see graphs. Defaults to False.
         ylabel_mag (str, optional): str for labeling top y-axis bode plot. Defaults to 'Zmod (Ω)'.
         ylabel_phase (str, optional): str for labeling bot y-axis bode plt. Defaults to 'Zphz (°)'.
@@ -194,7 +192,7 @@ def create_plots(
         ''' Saving & Showing '''
         if output_folder.exists():
             if save_toggle:
-                if save_generic_name:
+                if save_to_md:
                     bode_save = output_folder / f'Test{loop_count}_Bode{save_type}'
                     Bode_Plot.savefig(bode_save)
 
@@ -205,7 +203,7 @@ def create_plots(
                     print(f'Test {loop_count} bode & nyquist plots were created.')
                     print(f' - Saved at {os.path.abspath(output_folder)}')
 
-                if not save_generic_name:
+                if not save_to_md:
                     bode_save = output_folder / f'{key}_Bode{save_type}'
                     Bode_Plot.savefig(bode_save)
 
@@ -215,12 +213,13 @@ def create_plots(
                     # Printing
                     print(f'{key} bode & nyquist plots were created.')
                     print(f' - Saved at {os.path.abspath(output_folder)}')
+        if not output_folder.exists():
+            raise FileNotFoundError(f"The path {os.path.abspath(output_folder)} doesn't exist.")
 
     ''' Overlays '''
     # Titles
     Bode_Overlay.suptitle('Overlay Bode Plot')
     Nyquist_Over_Fig.suptitle('Overlay Nyquist Plot')
-    Nyquist_Over_Ax.invert_yaxis()
 
     # Labels
     Overlay_Mag.set_ylabel(ylabel_mag)
@@ -230,6 +229,7 @@ def create_plots(
     Nyquist_Over_Ax.set_ylabel(ylabel_nyquist)
     Nyquist_Over_Ax.set_xlabel(xlabel_nyquist)
     Nyquist_Over_Ax.grid(True, alpha = .3)
+    Nyquist_Over_Ax.invert_yaxis()
 
     Overlay_Phase.legend()
     Nyquist_Over_Ax.legend()

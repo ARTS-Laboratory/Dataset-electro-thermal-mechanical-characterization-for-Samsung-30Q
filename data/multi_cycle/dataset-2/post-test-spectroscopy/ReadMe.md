@@ -3,15 +3,22 @@ Test Date: (Enter Date)
 
 How to use:
  1) Open Impedance_From_DTA
- 2) Change the folder path
-     - The data folder should be a subdirectory of updated folder path
-     - File should like the image below
-        <img src="./media/FileStructure.png" alt="File Structure">
- 3) If needed change the cell count
-     - Default cell count is 3
-     - Will break the Display_Graph.md
-     - Will need to add or remove colors as desired
+ 2) Folders
+     - data: where .DTA files should be
+     - media:
+          - Where code saves graphs
+          - Display_Graphs.md reads the graphs
+ 3) Change the graph settings as desired
+     - Read the parameters if you want to change any settings
  4) Run the code.
+
+
+What this code does:
+ 1) Creates Nyquist & Bode plots
+     - Creates variable amount of graphs
+          - Depends on the amount of .DTA files
+ 2) Saves the plots
+ 3) Updates the Display_Graphs.md to show the created graphs
 
 This is an impedance test using a Gamry Reference 3000.
 
@@ -39,25 +46,3 @@ Test Settings
     - Custom Battery Holder Tray. Wood Base w/ reference alligator clips connected to the center of the banana plug.
     - No Floating Ground
     - No Faraday Cage
-
-Cells Tested:
- 1) Cell 1: 
- 
-    <img src="./media/POTENTIOSTATIC_EIS_TestRun_Cell_1_Bode.png" width="500" height="333.33" alt="Cell 1 Bode Plot">
-    
-    <img src="./media/POTENTIOSTATIC_EIS_TestRun_Cell_1_Nyquist.png" width="500" height="333.33" alt="Cell 1 Nyquist Plot">
- 2) Cell 2: 
-
-      <img src="./media/POTENTIOSTATIC_EIS_TestRun_Cell_2_Bode.png" width="500" height="333.33" alt="Cell 2 Bode Plot">
-    
-      <img src="./media/POTENTIOSTATIC_EIS_TestRun_Cell_2_Nyquist.png" width="500" height="333.33" alt="Cell 2 Nyquist Plot">
- 3) Cell 3:
- 
-      <img src="./media/POTENTIOSTATIC_EIS_TestRun_Cell_3_Bode.png" width="500" height="333.33" alt="Cell 3 Bode Plot">
-    
-      <img src="./media/POTENTIOSTATIC_EIS_TestRun_Cell_3_Nyquist.png" width="500" height="333.33" alt="Cell 3 Nyquist Plot">
- 4) Overlay of all 3 Cells:
- 
-      <img src="./media/POTENTIOSTATIC_EIS_TestRun_Overlay_Bode.png" width="500" height="333.33" alt="Overlay Bode Plot">
-    
-      <img src="./media/POTENTIOSTATIC_EIS_TestRun_Overlay_Nyquist.png" width="500" height="333.33" alt="Overlay Nyquist Plot">
