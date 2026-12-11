@@ -1,0 +1,29 @@
+LabVIEW Measurement	
+Writer_Version	2
+Reader_Version	2
+Separator	Tab
+Decimal_Separator	.
+Multi_Headings	No
+X_Columns	One
+Time_Pref	Absolute
+Operator	lvuser
+Description	Columns are: Time, Current, Voltage, Temp, Strain
+Date	2026/09/30
+Time	17:49:52.3737820000000000031
+***End_of_Header***	
+	
+Channels	4				
+Samples	1	1	1	1	
+Date	2026/09/30	2026/09/30	2026/09/30	2026/09/30	
+Time	17:49:52.3738159999999999816	17:49:52.3738259999999999916	17:49:52.3737820000000000031	17:49:52.3737909999999999844	
+X_Dimension	Time	Time	Time	Time	
+X0	0.0000000000000000E+0	0.0000000000000000E+0	0.0000000000000000E+0	0.0000000000000000E+0	
+Delta_X	1.000000	1.000000	1.000000	1.000000	
+***End_of_Header***					
+X_Value	Untitled	Untitled 1	Untitled 2	Untitled 3	Comment
+0.000000	NaN	NaN	26.392664	-0.000426
+1.000306	NaN	NaN	26.380204	-0.000426
+2.000929	NaN	NaN	26.391615	-0.000426
+3.001172	NaN	NaN	26.368944	-0.000426
+4.001433	NaN	NaN	26.380354	-0.000427
+5.001667	NaN	NaN	26.391969	-0.000427

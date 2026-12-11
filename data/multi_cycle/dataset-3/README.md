@@ -1,4 +1,4 @@
-# Dataset-4
+# Dataset-3
 
 ## Test Settings
 - Impedance:
@@ -7,7 +7,7 @@
 
 ## Test Setup
 - Data was collected on this test-setup:
-    - Add when data is collected 
+    - 3C no rest
     <!-- <p align="center">
     <img src="media/dataset3_test_setup.jpg" title="Dataset 3 Test-Setup" alt="dataset-3 test setup" width="400"/>
     </p>
