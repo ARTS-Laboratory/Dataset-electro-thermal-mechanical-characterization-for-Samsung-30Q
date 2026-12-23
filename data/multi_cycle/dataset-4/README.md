@@ -7,7 +7,7 @@
 
 ## Test Setup
 - Data was collected on this test-setup:
-    - Add when data is collected 
+    - 2C no rest
     <!-- <p align="center">
     <img src="media/dataset4_test_setup.jpg" title="Dataset 4 Test-Setup" alt="dataset-4 test setup" width="400"/>
     </p>
