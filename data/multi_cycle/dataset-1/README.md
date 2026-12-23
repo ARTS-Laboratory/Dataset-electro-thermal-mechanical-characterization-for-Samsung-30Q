@@ -32,3 +32,7 @@ This dataset contains charge and discharge data files from 3 independent cells. 
 
 Each cell folder contains seperate folders for charge and discharge data for each cycle.
 ---
+
+In dataset-1, the cell folders were renamed from Cell A (30Q003) to Cell 1, from Cell B (30Q004) to Cell 2, and from Cell C (30Q005) to Cell 3.
+
+
