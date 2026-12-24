@@ -71,7 +71,7 @@ Dataset 1 Capacity Plot
 
 ### Dataset 2
 <p align="center">
-<img src="dataset-2\images\capacity_vs_cycle.png" width="400"/>
+<img src="dataset-2\data\cycling\images\capacity_vs_cycle.png" width="400"/>
 </p>
 <p align="center">
 Dataset 2 Capacity Plot
@@ -79,7 +79,7 @@ Dataset 2 Capacity Plot
 
 ### Dataset 3
 <p align="center">
-<img src="dataset-3\images\capacity_vs_cycle.png" width="400"/>
+<img src="dataset-3\data\cycling\images\capacity_vs_cycle.png" width="400"/>
 </p>
 <p align="center">
 Dataset 3 Capacity Plot
@@ -87,7 +87,7 @@ Dataset 3 Capacity Plot
 
 ### Dataset 4
 <p align="center">
-<img src="dataset-4\images\capacity_vs_cycle.png" width="400"/>
+<img src="dataset-4\data\cycling\images\capacity_vs_cycle.png" width="400"/>
 </p>
 <p align="center">
 Dataset 4 Capacity Plot
