@@ -63,7 +63,7 @@
 ## State of Health (SOH) Plots
 ### Dataset 1
 <p align="center">
-<img src="dataset-1\images\capacity_vs_cycle.png" width="400"/>
+<img src="dataset-1\data\cycling\images\capacity_vs_cycle.png" width="400"/>
 </p>
 <p align="center">
 Dataset 1 Capacity Plot
