@@ -39,10 +39,13 @@ def discharge_capacity(path):
 
 
 folder = Path(__file__).resolve().parent
-data_folder = folder / "data" if (folder / "data").is_dir() else folder
-# Accept cell1, Cell 1, or cell_1 on both Windows and Linux.
-cells = {p.name.lower().replace(" ", "").replace("_", ""): p
-         for p in data_folder.iterdir() if p.is_dir()}
+data_folder = folder
+
+cells = {
+    "cell1": folder / "cell_1",
+    "cell2": folder / "cell_2",
+    "cell3": folder / "cell_3",
+}
 
 
 def read_cell(number):

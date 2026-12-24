@@ -1,4 +1,4 @@
-"""Place this script beside the data folder containing the three cell folders and run it."""
+"""Place this script beside the three cell folders and run it."""
 
 import IPython as IP
 if IP.get_ipython() is not None:
@@ -24,7 +24,6 @@ import pandas as pd
 plt.close('all')
 
 folder = Path(__file__).resolve().parent
-data = folder / 'data'
 images = folder / 'images'
 images.mkdir(exist_ok=True)
 
@@ -84,10 +83,14 @@ def read_phase(record):
     return frame
 
 
-cells = [index_cell(data / 'cell_1'), index_cell(data / 'cell_2'), index_cell(data / 'cell_3')]
+cells = [
+    index_cell(folder / "cell_1"),
+    index_cell(folder / "cell_2"),
+    index_cell(folder / "cell_3"),
+]
 cycles = sorted(cells[0].keys() & cells[1].keys() & cells[2].keys())
 if not cycles:
-    raise ValueError('No shared charge/discharge cycles in data/cell_1, cell_2, and cell_3.')
+    raise ValueError('No shared charge/discharge cycles in cell_1, cell_2, and cell_3.')
 print(f'Paired cycles per cell: {[len(cell) for cell in cells]}. Shared cycles: {len(cycles)}.')
 
 #%% Plot ten cycles at equal intervals through the shared records
