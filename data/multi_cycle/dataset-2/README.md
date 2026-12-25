@@ -13,7 +13,7 @@
 - **Impedance:** post-test EIS taken 3/23/2026, in `data/spectroscopy/post_test`. No pre-test EIS
 - **Files:** one `.lvm` file per charge and per discharge, in `data/cycling/cell_N/charge` and `data/cycling/cell_N/discharge`, named `charge_N_<cycle>.lvm`. The files have no header, and the time column is elapsed time from the start of logging. The raw logs are in `data/cycling/source_data_items`
 - **Notes:** the raw logs show 36 days of continuous cycling, with no break longer than about 1.5 hours. After cycling ended, the logger recorded temperature for about 7 more days. The measured voltage includes about 55 mΩ of extra cable and contact resistance: the voltage step when current switches on corresponds to 85 – 89 mΩ, versus 28 – 35 mΩ in datasets 1, 3, and 4. Charge voltage reads up to about 4.23 V. Cell 3's strain signal is erratic, with large offsets and dropouts
-- **Key publication:** Adebajo, K.O., Downey, A.R.J., Zhang, J., Cooper, N., Flemming, M., Stanzione, K., and Queenan, C., 2026. Fast charging effect on battery degradation, replacement cost, and operating profit in electric light utility aircraft using a multiphysics modeling approach. Preprint under review. [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6964508)
+- **Key publication:** Adebajo, K.O., Downey, A.R.J., Zhang, J., Cooper, N., Flemming, M., Stanzione, K., and Queenan, C., 2026. Fast charging effect on battery degradation, replacement cost, and operating profit in electric light utility aircraft using a multiphysics modeling approach. 
 
 <p align="center">
 <img src="data/cycling/images/capacity_vs_cycle.png" title="Dataset 2 capacity" alt="dataset-2 discharge capacity vs cycle" width="600"/>
