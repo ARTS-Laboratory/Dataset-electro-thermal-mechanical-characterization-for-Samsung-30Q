@@ -31,8 +31,15 @@ Current, voltage, temperature, and strain for cycle 88, with the 60 minute rest 
 </p>
 
 <p align="center">
-<img src="media/dataset-1_testsetup.png" title="Dataset 1 test setup" alt="dataset-1 test setup" width="400"/>
+<img src="media/cells.jpg" title="Dataset 1 lab setup" alt="dataset-1 battery lab setup" width="500"/>
 </p>
 <p align="center">
-Test setup: (a) battery cyclers and temperature control enclosures, (b) 30Q cells with strain gauges and thermocouples. From Flemming et al. (2026), CC BY 4.0.
+Battery lab at the time of this test, with the NH Research 9200 battery test systems on the left.
+</p>
+
+<p align="center">
+<img src="media/image6.jpeg" title="Dataset 1 cells" alt="dataset-1 cells in the temperature control enclosure" width="500"/>
+</p>
+<p align="center">
+Cells in the temperature control enclosure, with strain gauges, thermocouples, and cycler leads. The cell labeled 30Q003 is cell_1.
 </p>
