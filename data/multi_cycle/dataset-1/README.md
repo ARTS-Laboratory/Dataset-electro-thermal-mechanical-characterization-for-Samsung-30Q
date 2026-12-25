@@ -41,5 +41,5 @@ Battery lab at the time of this test, with the NH Research 9200 battery test sys
 <img src="media/cells.jpeg" title="Dataset 1 cells" alt="dataset-1 cells in the temperature control enclosure" width="500"/>
 </p>
 <p align="center">
-Cells in the temperature control enclosure, with strain gauges, thermocouples, and cycler leads. The cell labeled 30Q003 is cell_1.
+Cells in the temperature control enclosure, with strain gauges, thermocouples, and cycler leads.
 </p>
