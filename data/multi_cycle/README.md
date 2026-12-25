@@ -97,4 +97,4 @@ multi_cycle dataset 6 batteries.
 ## Key publications
 
 - **dataset-1:** Flemming II, M., Anthony, G., Limbaugh, R.L., and Downey, A.R.J., 2026. Cycle-wise detrending method for strain-based aging characterization and feature development of batteries: Case study of 18650 NMC Li-ion cells. *Journal of Energy Storage*, 178, 123341. [doi:10.1016/j.est.2026.123341](https://doi.org/10.1016/j.est.2026.123341)
-- **dataset-2:** Adebajo, K.O., Downey, A.R.J., Zhang, J., Cooper, N., Flemming, M., Stanzione, K., and Queenan, C., 2026. Fast charging effect on battery degradation, replacement cost, and operating profit in electric light utility aircraft using a multiphysics modeling approach. Preprint under review. [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6964508)
+- **dataset-2:** Adebajo, K.O., Downey, A.R.J., Zhang, J., Cooper, N., Flemming, M., Stanzione, K., and Queenan, C., 2026. Fast charging effect on battery degradation, replacement cost, and operating profit in electric light utility aircraft using a multiphysics modeling approach. Preprint under review. 
