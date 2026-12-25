@@ -34,7 +34,7 @@ Current, voltage, temperature, and strain for cycle 88, with the 60 minute rest 
 <img src="media/labSetup.jpg" title="Dataset 1 lab setup" alt="dataset-1 battery lab setup" width="500"/>
 </p>
 <p align="center">
-The battery lab around the time of this test, with the NH Research 9200 battery test systems on the left. This is a reference photo of the lab, not of this test's exact setup. The lab layout changed often, and the setup used for this test is shown in Fig. 3 of Flemming et al. (2026).
+The battery lab around the time of this test, with the NH Research 9200 battery test systems on the left. This is a reference photo of the lab, not of this test's exact setup, as the lab layout changed often.
 </p>
 
 <p align="center">
