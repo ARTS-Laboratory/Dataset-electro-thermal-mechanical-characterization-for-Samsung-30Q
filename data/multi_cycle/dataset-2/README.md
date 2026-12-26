@@ -1,7 +1,7 @@
 # Dataset-2
 
 - **Test:** 1C charge and 1C discharge, no rest period
-- - **Dates:** 1/19/2026 – 3/6/2026 (estimated, since the files carry no timestamps). The start is when the repo first noted acquisition in progress. The end is counted back from the data push on 3/13/2026, since the raw logs end with about 7 days of temperature-only logging. The raw logs hold 36 days of continuous cycling within this window, and post-test impedance was taken on 3/23/2026
+- **Dates:** about 1/19/2026 – 3/6/2026. Start from the first repo note of acquisition in progress; end counted back from the 3/13/2026 data push
 - **Cells:** Samsung INR18650-30Q (3.0 Ah nominal), `cell_1` – `cell_3`
 - **Charge:** CC at 3 A (1C) to 4.2 V, then CV at 4.2 V until the current falls to about 0.07 A
 - **Discharge:** CC at 3 A (1C) to 2.5 V, then CV at 2.5 V until the current falls to about 0.14 A
