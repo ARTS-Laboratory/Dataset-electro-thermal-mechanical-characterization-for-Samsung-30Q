@@ -26,19 +26,6 @@ The dataset consists of three cells, each at:
  - Room temperature, 30, 40, and 50 °C for 1C discharge and High Power Pulse Characterization (In Progress)
  - The monitored data includes current, voltage, temperature, and Hoop strain with respect to time -->
 
-## Data Visualization
-- The following plot is an example of how a 30Q battery discharges at a constant C-Rate
-
-<p align="center">
-<img src="media/S001_Voltage.png"" alt="drawing" width="400"/>
-</p>
-<p align="center">
-The voltage per C-rate with respect to depth of discharge for cell S001 
-</p>
-<p align="center">
-Data can be found in single_cell/dataset-1
-</p>
-
 ## Licensing and Citation
 
 This work is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License [cc-by-sa 4.0].
