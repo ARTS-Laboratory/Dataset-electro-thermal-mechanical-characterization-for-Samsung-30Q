@@ -77,6 +77,8 @@ plt.axhline(3.0, color="black", linestyle="--", label="30Q nominal capacity (3.0
 plt.axhline(0.90 * 3.0, color="slategray", linestyle=":", label="90% capacity (2.7 Ah)")
 plt.axhline(0.80 * 3.0, color="darkgoldenrod", linestyle=":", label="80% capacity (2.4 Ah)")
 plt.axhline(0.70 * 3.0, color="firebrick", linestyle=":", label="70% capacity (2.1 Ah)")
+plt.axhline(0.60 * 3.0, color="darkmagenta", linestyle=":", label="60% capacity (1.8 Ah)")
+plt.axhline(0.50 * 3.0, color="saddlebrown", linestyle=":", label="50% capacity (1.5 Ah)")
 plt.plot(cell1.index, cell1.values, ".", markersize=3, label="Cell 1")
 plt.plot(cell2.index, cell2.values, ".", markersize=3, label="Cell 2")
 plt.plot(cell3.index, cell3.values, ".", markersize=3, label="Cell 3")
