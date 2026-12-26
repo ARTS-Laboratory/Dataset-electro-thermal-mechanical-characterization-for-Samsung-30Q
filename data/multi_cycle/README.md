@@ -18,7 +18,7 @@ Dataset 1 discharge capacity.
 ## dataset-2
 
 - 1C charge and discharge, no rest
-- About late January – late February 2026 (estimated)
+- 1/19/2026 – 3/6/2026
 - Details: [dataset-2](dataset-2/README.md)
 
 <p align="center">
