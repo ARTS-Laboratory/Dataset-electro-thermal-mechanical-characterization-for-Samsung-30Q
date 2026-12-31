@@ -1,4 +1,5 @@
 # Dataset electro-thermal-mechanical characterization for Samsung 30Q
+Datasets for the Samsung 30Q battery for electro-thermal, mechanical, and deformation characterization 
 
 ### LabView Code, Test setups, & impedance data need to be added
 Dataset for the Samsung 30Q battery for electro-thermal and deformation characterization
