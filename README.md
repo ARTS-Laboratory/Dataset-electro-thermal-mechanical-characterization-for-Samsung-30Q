@@ -1,14 +1,14 @@
 # Dataset electro-thermal-mechanical characterization for Samsung 30Q
 Datasets for the Samsung 30Q battery for electro-thermal, mechanical, and deformation characterization 
 
-## Key Features of Samsung 30T cell
-- **Capacity**: 4,00mAh
-- **Nominal Voltage**: 3.6V
-- **Max Continuous Discharge Current**: 35A
-- **Cell dimensions**:
-  - **Height**: 70.30mm
-  - **Diameter**: 21.22mm
-  - **Surface Area**: 14.145cm^2 
+## Key Features of the Samsung 30Q Cell
+- **Nominal capacity:** 3,000 mAh
+- **Nominal voltage:** 3.6 V
+- **Maximum continuous discharge current:** 15 A at 25 °C
+- **Cell dimensions:**
+  - **Height:** 64.85 ± 0.15 mm
+  - **Diameter:** 18.33 ± 0.07 mm
+  - **External surface area:** approximately 42.6 cm², calculated as a cylinder including both ends
 
 ## Licensing and Citation
 
