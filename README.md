@@ -6,9 +6,9 @@ Datasets for the Samsung 30Q battery for electro-thermal, mechanical, and deform
 - **Nominal voltage:** 3.6 V
 - **Maximum continuous discharge current:** 15 A at 25 °C
 - **Cell dimensions:**
-  - **Height:** 64.85 ± 0.15 mm
-  - **Diameter:** 18.33 ± 0.07 mm
-  - **External surface area:** approximately 42.6 cm², calculated as a cylinder including both ends
+  - **Height:** 65 mm
+  - **Diameter:** 18 mm
+  - **External surface area:** 41.8 cm²
 
 ## Licensing and Citation
 
