@@ -1,30 +1,14 @@
-# Dataset Electrothermal Deformation Characterization for Samsung 30Q Cell
-### LabView Code, Test setups, & impedance data need to be added
-Dataset for the Samsung 30Q battery for electro-thermal and deformation characterization
+# Dataset electro-thermal-mechanical characterization for Samsung 30Q
+Datasets for the Samsung 30Q battery for electro-thermal, mechanical, and deformation characterization 
 
-The Samsung 30Q is a high-performance lithium-ion cell widely used in various applications, including e-bikes, power tools, and other high-drain devices. Cycling refers to the process of charging and discharging the battery repeatedly.
-
-## Key Features of the Samsung 30Q:
-- **Capacity**: 3000mAh
-- **Nominal Voltage**: 3.6V
-- **Max Continuous Discharge Current**: 15A
-- **Cycle Life**:
-  - The battery is rated for around 300-500 cycles with minimal capacity loss under optimal conditions.
-  - Proper care can extend its lifespan.
-
-## Test Types 
-- Hybrid Pulse Power Characterization Tests (HPPC)
-  - Current pulses are applied to the battery to test its response
-- Multiple Cycles Tests
-  - Batteries are cycled multiple times per test
-- Single Cycle Tests
-  - Batteries are only cycled once per test
-
-<!-- ## Datasets
-The dataset consists of three cells, each at:
- - Room temperature for for discharge rates C/10, 1C, 2C, 3C, and 4C
- - Room temperature, 30, 40, and 50 °C for 1C discharge and High Power Pulse Characterization (In Progress)
- - The monitored data includes current, voltage, temperature, and Hoop strain with respect to time -->
+## Key Features of the Samsung 30Q Cell
+- **Discharge capacity:** 3,000 mAh
+- **Nominal voltage:** 3.6 V
+- **Maximum continuous discharge current:** 15 A
+- **Cell dimensions:**
+  - **Height:** 65 mm
+  - **Diameter:** 18 mm
+  - **External surface area:** 41.8 cm²
 
 ## Licensing and Citation
 
@@ -38,14 +22,14 @@ Cite this as:
 @Misc{ARTSLabDatasetElectrothermalDeformation,    
   author = {ARTS-Lab},  
   howpublished = {GitHub},  
-  title  = {Dataset Electrothermal Deformation Characterization for {S}amsung 30Q Cell},    
+  title  = {Dataset electro-thermal-mechanical characterization for {S}amsung 30Q},    
   groups = {ARTS-Lab},    
-  url    = {https://github.com/ARTS-Laboratory/dataset-electrothermal-deformation-characterization-for-samsung-30Q-cell},   
+  url    = {https://github.com/ARTS-Laboratory/Dataset-electro-thermal-mechanical-characterization-for-Samsung-30Q},   
   note  = {Accessed: Month dd, yyyy},   
 }
 
 <p align="center">
-<img src="media/QR-code.png" alt="drawing" width="200"/>
+<img src="media/QR-for-ARTS-Laboratory.png" alt="QR Code" width="200"/>
 </p>
 <p align="center">
 QR code for repo.
