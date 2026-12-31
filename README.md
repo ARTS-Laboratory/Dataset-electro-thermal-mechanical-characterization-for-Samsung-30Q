@@ -22,7 +22,7 @@ Cite this as:
 @Misc{ARTSLabDatasetElectrothermalDeformation,    
   author = {ARTS-Lab},  
   howpublished = {GitHub},  
-  title  = {Dataset Electrothermal Deformation Characterization for {S}amsung 30Q},    
+  title  = {Dataset electro-thermal-mechanical characterization for {S}amsung 30Q},    
   groups = {ARTS-Lab},    
   url    = {https://github.com/ARTS-Laboratory/Dataset-electro-thermal-mechanical-characterization-for-Samsung-30Q},   
   note  = {Accessed: Month dd, yyyy},   
