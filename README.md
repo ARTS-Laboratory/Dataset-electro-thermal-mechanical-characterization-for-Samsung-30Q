@@ -1,6 +1,24 @@
 # Dataset electro-thermal-mechanical characterization for Samsung 30Q
 Datasets for the Samsung 30Q battery for electro-thermal, mechanical, and deformation characterization 
 
+## Key Features of Samsung 40T cell
+- **Capacity**: 4,00mAh
+- **Nominal Voltage**: 3.6V
+- **Max Continuous Discharge Current**: 35A
+- **Cell dimensions**:
+  - **Height**: 70.30mm
+  - **Diameter**: 21.22mm
+  - **Surface Area**: 14.145cm^2 
+
+## Licensing and Citation
+
+This work is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License [cc-by-sa 4.0].
+
+[![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC_BY--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+
+
+Cite this as: 
+
 ### LabView Code, Test setups, & impedance data need to be added
 Dataset for the Samsung 30Q battery for electro-thermal and deformation characterization
 
