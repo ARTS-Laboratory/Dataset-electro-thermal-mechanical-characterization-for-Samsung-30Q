@@ -4,7 +4,7 @@ Datasets for the Samsung 30Q battery for electro-thermal, mechanical, and deform
 ## Key Features of the Samsung 30Q Cell
 - **Nominal capacity:** 3,000 mAh
 - **Nominal voltage:** 3.6 V
-- **Maximum continuous discharge current:** 15 A at 25 °C
+- **Maximum continuous discharge current:** 15 A
 - **Cell dimensions:**
   - **Height:** 65 mm
   - **Diameter:** 18 mm
